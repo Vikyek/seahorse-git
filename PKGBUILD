@@ -5,19 +5,18 @@
 # Contributor: Jan de Groot <jgc@archlinux.org>
 # Contributor: Michel Brabants <michel.linux@tiscali.be>
 pkgname=seahorse-git
-pkgver=41.0+41+g8bbc1f48
+pkgver=47.0.1+121+gddc7a465
 pkgrel=1
 pkgdesc="GNOME application for managing encryption keys and passwords in the
 GNOME Keyring."
 url="https://wiki.gnome.org/Apps/Seahorse"
 arch=(x86_64)
-license=(GPL)
+license=(GPL-2.0-or-later)
 options=(debug !strip)
-depends=(gtk3 gcr libsecret libsoup gpgme gnome-keyring libpwquality libhandy)
+depends=(gtk4 libadwaita gcr-4 libsecret libsoup3 gpgme gnupg gnome-keyring libpwquality qrencode libldap openssh)
 conflicts=('seahorse')
-provides=('seahorse')
-makedepends=(libldap yelp-tools gobject-introspection vala git meson)
-provides=(x11-ssh-askpass)
+provides=('seahorse' 'x11-ssh-askpass')
+makedepends=(docbook-xsl libxslt yelp-tools gobject-introspection vala git meson)
 # Tag: 3.30.0: 7e0535880a2010df356d9c468c68cdcb77b45431
 #_commit=7e0535880a2010df356d9c468c68cdcb77b45431
 #source=("git+https://gitlab.gnome.org/GNOME/seahorse.git#commit=$_commit")
